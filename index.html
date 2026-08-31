@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Creative Developer</title>
+    <meta name="description" content="A premium portfolio of a creative developer, showcasing projects, skills, and experience.">
+    <!-- Google Fonts: Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Gradient Orbs for Background -->
+    <div class="bg-orb orb-1"></div>
+    <div class="bg-orb orb-2"></div>
+    <div class="noise-overlay"></div>
+
+    <!-- Floating Transparent Header -->
+    <header class="header" id="header">
+        <div class="container header-container">
+            <a href="#" class="logo">Portfo<span>lio.</span></a>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#hero" class="nav-link">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#education" class="nav-link">Education</a></li>
+                    <li><a href="#cv" class="nav-link">CV</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            <button class="mobile-menu-btn" aria-label="Toggle Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Unusual Hero Section -->
+        <section id="hero" class="hero section">
+            <div class="container hero-container">
+                <div class="hero-content" class="reveal">
+                    <span class="subtitle">Hello, I am</span>
+                    <h1 class="title">A Creative<br><span class="gradient-text">Developer</span> &<br>Designer.</h1>
+                    <p class="description">I craft premium, interactive digital experiences that blend stunning aesthetics with robust engineering.</p>
+                    <div class="hero-cta">
+                        <a href="#contact" class="btn btn-primary">Let's Talk</a>
+                        <a href="#about" class="btn btn-secondary">Explore More</a>
+                    </div>
+                </div>
+                <div class="hero-visual reveal-right">
+                    <div class="card-3d-wrapper">
+                        <div class="card-3d">
+                            <div class="card-glass">
+                                <div class="card-image-placeholder">
+                                    <!-- Using a generic placeholder for the avatar -->
+                                    <!-- <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                                        <circle cx="12" cy="7" r="4"></circle>
+                                    </svg> -->
+                                    <img src="image/pp.jpg" alt="">
+                                </div>
+                                <div class="card-info">
+                                    <h3>M. Abyan Zahir</h3>
+                                    <p>Web Developer</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section id="stats" class="stats section">
+            <div class="container stats-container">
+                <div class="stat-item reveal-up">
+                    <h2 class="counter" data-target="2">0</h2>
+                    <p>Years Experience</p>
+                </div>
+                <div class="stat-item reveal-up" style="transition-delay: 0.1s;">
+                    <h2 class="counter" data-target="5">0</h2><span>+</span>
+                    <p>Projects Completed</p>
+                </div>
+                <div class="stat-item reveal-up" style="transition-delay: 0.2s;">
+                    <h2 class="counter" data-target="10">0</h2><span>+</span>
+                    <p>Happy Clients</p>
+                </div>
+                <div class="stat-item reveal-up" style="transition-delay: 0.3s;">
+                    <h2 class="counter" data-target="1">0</h2>
+                    <p>Awards Won</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about section">
+            <div class="container about-container">
+                <div class="about-image reveal">
+                    <div class="image-glass-frame">
+                        <div class="image-inner">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-content reveal-right">
+                    <span class="section-subtitle">About Me</span>
+                    <h2 class="section-title">Bridging the gap between <span class="gradient-text">design and code.</span></h2>
+                    <p>I'm a passionate developer focused on creating immersive and interactive digital experiences. With a strong foundation in modern web technologies and a keen eye for design, I bring ideas to life on the canvas of the web.</p>
+                    <p>My journey started with a fascination for how things work under the hood, and evolved into a love for crafting elegant solutions to complex problems.</p>
+                    <div class="about-details">
+                        <div class="detail-item">
+                            <span class="label">Name:</span>
+                            <span class="value">M. Abyan Zahir</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="label">Email:</span>
+                            <span class="value">hello@gmail.com</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="label">Location:</span>
+                            <span class="value">Malang, Indonesia</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills section">
+            <div class="container skills-container">
+                <div class="section-header text-center reveal-up">
+                    <span class="section-subtitle">My Expertise</span>
+                    <h2 class="section-title">Technical <span class="gradient-text">Skills</span></h2>
+                </div>
+                <div class="skills-grid">
+                    <!-- Frontend -->
+                    <div class="skill-category glass-card reveal-up">
+                        <h3>Frontend</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">HTML5</span>
+                            <span class="skill-tag">CSS3</span>
+                            <span class="skill-tag">JavaScript (ES6+)</span>
+                            <span class="skill-tag">React.js</span>
+                            <span class="skill-tag">Tailwind CSS</span>
+                        </div>
+                    </div>
+                    <!-- Backend -->
+                    <div class="skill-category glass-card reveal-up" style="transition-delay: 0.1s;">
+                        <h3>Backend</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Node.js</span>
+                            <span class="skill-tag">Express</span>
+                            <span class="skill-tag">Python</span>
+                            <span class="skill-tag">MongoDB</span>
+                            <span class="skill-tag">PostgreSQL</span>
+                        </div>
+                    </div>
+                    <!-- Tools -->
+                    <div class="skill-category glass-card reveal-up" style="transition-delay: 0.2s;">
+                        <h3>Tools & Design</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Git / GitHub</span>
+                            <span class="skill-tag">Figma</span>
+                            <span class="skill-tag">Adobe XD</span>
+                            <span class="skill-tag">Webpack</span>
+                            <span class="skill-tag">Docker</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="education section">
+            <div class="container education-container">
+                <div class="section-header text-center reveal-up">
+                    <span class="section-subtitle">Journey</span>
+                    <h2 class="section-title">Education & <span class="gradient-text">Experience</span></h2>
+                </div>
+                <div class="timeline">
+                    <div class="timeline-item reveal-up">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-date">2021 - Present</span>
+                            <h3 class="timeline-title">Senior Frontend Developer</h3>
+                            <span class="timeline-subtitle">Tech Innovators Inc.</span>
+                            <p>Leading the frontend team in developing high-performance web applications using React and modern CSS architectures.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item reveal-up">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-date">2018 - 2021</span>
+                            <h3 class="timeline-title">Web Developer</h3>
+                            <span class="timeline-subtitle">Creative Agency</span>
+                            <p>Developed and maintained various client websites, focusing on responsive design, animations, and cross-browser compatibility.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item reveal-up">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-date">2014 - 2018</span>
+                            <h3 class="timeline-title">Bachelor of Computer Science</h3>
+                            <span class="timeline-subtitle">University of Technology</span>
+                            <p>Graduated with honors. Specialized in software engineering, UI/UX design principles, and algorithms.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CV Section -->
+        <section id="cv" class="cv section">
+            <div class="container cv-container text-center" style="max-width: 600px; margin: 0 auto;">
+                <div class="glass-card reveal-up">
+                    <span class="section-subtitle">Resume</span>
+                    <h2 class="section-title">Download My <span class="gradient-text">CV</span></h2>
+                    <p style="color: var(--text-secondary); margin-bottom: 30px; font-size: 1.1rem;">Get a detailed overview of my skills, experience, and education.</p>
+                    <a href="#" class="btn btn-primary" download style="display: inline-block;">Download PDF</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section">
+            <div class="container contact-container">
+                <div class="contact-info reveal">
+                    <span class="section-subtitle">Get In Touch</span>
+                    <h2 class="section-title">Let's work <span class="gradient-text">together.</span></h2>
+                    <p>I'm currently available for freelance work and open to new opportunities. If you have a project that you want to get started or think you need my help with something, then get in touch.</p>
+                    
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <div class="icon-box">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                            </div>
+                            <div>
+                                <h4>Email</h4>
+                                <a href="mailto:hello@gmail.com">hello@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <div class="icon-box">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                            </div>
+                            <div>
+                                <h4>Location</h4>
+                                <span>Malang, Indonesia</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form-wrapper reveal-right">
+                    <form class="contact-form glass-card">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" placeholder="Fulan" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" placeholder="john@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" rows="5" placeholder="How can I help you?" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <a href="#" class="logo">Portfo<span>lio.</span></a>
+                </div>
+                <div class="social-links">
+                    <a href="#" class="social-link" aria-label="GitHub">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                    </a>
+                    <a href="#" class="social-link" aria-label="LinkedIn">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                    </a>
+                    <a href="#" class="social-link" aria-label="Twitter">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="current-year"></span> M. Abyan Zahir. All rights reserved.</p>
+                <p>Designed with <span style="color: #e25555;">👍</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

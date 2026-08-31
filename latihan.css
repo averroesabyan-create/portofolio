@@ -1,0 +1,52 @@
+body{
+    margin: 0px;
+    background-image: url(image/Gemini_Generated_Image_817i58817i58817i.jpg);  
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.hero{
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.kanan-kiri{
+    gap: 100px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+}
+
+img{
+    width: 257px;
+    border-radius: 20px;
+}
+
+h3{
+    width: 250px;
+    height: auto;
+}
+
+.kanan{
+    text-align: center;
+    padding: 10px;
+    border: 1px solid black;
+    border-radius: 10px;
+    color: white;
+    font-family: 'Outfit', sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    backdrop-filter: blur(3px);
+}
+
+.kiri{
+    padding: 10px;
+    border: 1px solid black;
+    border-radius: 10px;
+    color: white;
+    font-family: 'Outfit', sans-serif;
+    backdrop-filter: blur(3px);
+}
