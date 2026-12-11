@@ -1,12 +1,30 @@
+@font-face {
+    font-family: 'SF Pro Display';
+    src: url('fonts/SFPRODISPLAYREGULAR.woff2') format('woff2');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'SF Pro Display';
+    src: url('fonts/SFPRODISPLAYMEDIUM.woff2') format('woff2');
+    font-weight: 500;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'SF Pro Display';
+    src: url('fonts/SFPRODISPLAYBOLD.woff2') format('woff2');
+    font-weight: bold;
+    font-style: normal;
+}
+
 body{
-    margin: 0px;
-    background-image: url(image/Gemini_Generated_Image_817i58817i58817i.jpg);  
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
+    margin: -400px auto;
 }
 
 .hero{
+    display: inline-block;
     min-height: 100vh;
     display: flex;
     align-items: center;
@@ -24,10 +42,13 @@ img{
     width: 257px;
     border-radius: 20px;
 }
-
+/*ini adalah font untuk h3*/
 h3{
+    color: #000000;
+    text-align: left;
     width: 250px;
     height: auto;
+    font: italic small-caps 500 25px 'SF Pro Display', sans-serif;
 }
 
 .kanan{
@@ -36,17 +57,61 @@ h3{
     border: 1px solid black;
     border-radius: 10px;
     color: white;
-    font-family: 'Outfit', sans-serif;
+    font-family: 'SF Pro Display', sans-serif;
     font-size: 20px;
     font-weight: 600;
     backdrop-filter: blur(3px);
 }
 
 .kiri{
+    width: 50px;
+    overflow: auto;
     padding: 10px;
     border: 1px solid black;
     border-radius: 10px;
     color: white;
-    font-family: 'Outfit', sans-serif;
+    font-family: 'SF Pro Display', sans-serif;
     backdrop-filter: blur(3px);
+}
+
+.b:link{
+    color: black;
+}
+
+.b:hover{
+    color: brown;
+}
+
+.b:active{
+    color: rgb(0, 255, 42);
+}
+
+
+li :last-child a{
+    color: rgb(72, 118, 255);
+    text-decoration: line-through
+}
+li :last-child a:hover{
+    color: rgb(7, 7, 7);
+    text-decoration: underline;
+}
+li :last-child a:active{
+    color: rgb(0, 255, 42);
+    text-decoration: underline;
+}
+li :nth-child(3){
+    color: brown;
+}
+
+.kanan ul li{
+    text-decoration: none;
+    display: none;
+}
+
+.satu{
+    margin: 200px auto 50px;
+    height: 100px;
+    width: 400px;
+    background-color: #ffffff;
+    overflow: auto;
 }
